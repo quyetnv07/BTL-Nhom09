@@ -7,8 +7,8 @@ Lớp: 2510A07
 
 | STT | Họ và tên | MSSV | Mã vai trò | Vai trò |
 | :-: | :--- | :--- | :-: | :--- |
-| 1 | Triệu Sinh Dương | 25A1001D0107 | KT | Kiến trúc sư trưởng |
-| 2 | Nguyễn Hoàng Duy Khiêm | 25A1001D0193 | YC | Phân tích yêu cầu |
+| 1 | Triệu Sinh Dương | 25A1001D0107 | YC | Phân tích yêu cầu |
+| 2 | Nguyễn Hoàng Duy Khiêm | 25A1001D0193 | KT | Kiến trúc sư trưởng |
 | 3 | Nguyễn Xuân Lập | 25A1001D0209 | CN | Phân tích chức năng |
 | 4 | Bùi Duy Mạnh | 25A1001D0226 | DL | Kỹ sư dữ liệu |
 | 5 | Trịnh Thị Bảo Ngọc | 25A1001D0262 | BM | Bảo mật - giao diện - kiểm thử |
